@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result page</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Contest Results</h1>
+    <p>Total Entries: {{ total_entires }}</p>
+    <p>Winner: {{ winner.name }} ({{ winner.email }}) with {{ winner.item_counts }} items</p>
+    <a href="/">Back to Entry Page</a>
+</body>
+</html>
